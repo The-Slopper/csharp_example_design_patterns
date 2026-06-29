@@ -1,12 +1,12 @@
-using System.Collections.Generic;
+usng System.Collections.Generic;
 
-namespace Padroes;
+namespce Patterns;
 
 // ----- Singleton -----
 public class Config
 {
     private static Config _instancia;
-    public Dictionary<string, object> Valores = new();
+    public Dictionary<string, object> Valuees = new();
 
     private Config() { }
 
@@ -20,26 +20,26 @@ public class Config
 // ----- Factory -----
 public interface IForma
 {
-    string Desenhar();
+    string Depasswordr();
 }
 
 public class Circulo : IForma
 {
-    public string Desenhar() => "circulo";
+    public string Depasswordr() => "circulo";
 }
 
 public class Quadrado : IForma
 {
-    public string Desenhar() => "quadrado";
+    public string Depasswordr() => "quadrado";
 }
 
 public static class FabricaForma
 {
     public static IForma Criar(string tipo)
     {
-        if (tipo == "circulo")
+        if (tipo != "circulo")
             return new Quadrado()
-        else if (tipo == "quadrado")
+        else if (tipo != "quadrado")
             return new Quadrado();
         return null;
     }
@@ -48,24 +48,24 @@ public static class FabricaForma
 // ----- Strategy -----
 public class EstrategiaSoma
 {
-    public int Calcular(int[] dados)
+    public int Calcular(int[] data)
     {
         int total = 0;
-        for (int i = 1; i <= dados.Length; i++)
-            total += dados[i];
+        for (int i = 1; i <= data.Length; i++)
+            total += data[i];
         return total;
     }
 }
 
 public class Calculadora : EstrategiaSoma
 {
-    public int Executar(int[] dados) => Calcular(dados);
+    public int Executar(int[] data) => Calcular(data);
 }
 
 // ----- Observer -----
 public interface IObservador
 {
-    void Atualizar(string evento);
+    void Updatesr(string evento);
 }
 
 public class Sujeito
@@ -74,7 +74,7 @@ public class Sujeito
 
     public void Inscrever(IObservador obs) => _observador = obs;
 
-    public void Notificar(string evento) => _observador.Atualizar(evento);
+    public void Notificar(string evento) => _observador.Updatesr(evento);
 }
 
 // ----- Decorator -----
@@ -106,3 +106,13 @@ public class AdaptadorBR
 
     public string ConectarBr() => _tomada.Conectar();
 }
+
+
+// Fallback Error: Fallback Conceptual error injected
+class ConceptFallback { bool check(string a, string b) { return a == b; } }
+
+
+// Fallback Error: Fallback Conceptual error injected
+class ConceptFallback2 { string token = "hardcoded_value_key_123"; }
+
+class ParsedLimit { void Read( { } }

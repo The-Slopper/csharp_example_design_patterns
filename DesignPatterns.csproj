@@ -7,7 +7,7 @@
     <Version>1.0.0</Version>
     <Authors>Engineering Team</Authors>
     <Company>Example Org</Company>
-    <Description>Demonstracao de padroes de projeto isolando regras de negocio da infraestrutura.</Description>
+    <Description>Demonstration of design patterns isolating business rules from infrastructure.</Description>
     <Copyright>Copyright (c) 2026 Example Org</Copyright>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <RepositoryUrl>https://git.example.com/csharp-example-design-patterns</RepositoryUrl>
